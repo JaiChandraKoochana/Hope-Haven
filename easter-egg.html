@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Easter Egg – Behind the Scenes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Reuse site styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* =========================
+       EASTER EGG PAGE STYLES
+    ========================= */
+    .egg-wrapper {
+      padding: 50px 8% 70px;
+      background: #f1f5f9;
+    }
+
+    .egg-hero {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 32px 34px;
+      box-shadow: 0 12px 32px rgba(15,23,42,0.12);
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .egg-hero h1 {
+      font-size: 32px;
+      color: #111827;
+      margin-bottom: 12px;
+    }
+
+    .egg-hero p {
+      font-size: 16px;
+      color: #374151;
+      line-height: 1.7;
+      max-width: 900px;
+    }
+
+    .tip {
+      margin-top: 18px;
+      font-size: 14px;
+      color: #6b7280;
+      text-align: right;
+      font-style: italic;
+    }
+
+    /* Progress bar */
+    .progress-wrap {
+      margin-top: 18px;
+    }
+
+    .progress-label {
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .progress-bar {
+      width: 260px;
+      height: 10px;
+      background: #e5e7eb;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      width: 75%;
+      height: 100%;
+      background: #2563eb;
+      border-radius: 999px;
+    }
+
+    /* Two-column layout */
+    .egg-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+    }
+
+    .egg-card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 28px 28px 30px;
+      box-shadow: 0 10px 28px rgba(15,23,42,0.10);
+    }
+
+    .egg-card h2 {
+      font-size: 26px;
+      margin-bottom: 14px;
+      color: #111827;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .egg-card ul {
+      margin-left: 20px;
+    }
+
+    .egg-card li {
+      margin-bottom: 8px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #374151;
+    }
+
+    .egg-card strong {
+      color: #111827;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .egg-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tip {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER (same as site, no egg icon here) -->
+<header class="main-header">
+    <!-- Logo -->
+    <a href="index.html">
+      <img src="hopehaveimg.png" alt="Hope Haven logo" class="header-logo">
+    </a>
+
+    <!-- Nav links -->
+    <nav class="header-nav">
+      <!-- this one is the current page so it has class="active"  -->
+      <a href="Find Resources.html" class="active">Find Resources</a>
+      <a href="volunteer-donate.html">Volunteer &amp; Donate</a>
+      <a href="about.html">About Us</a>
+      <a href="Community Stories.html">Community Stories</a>
+      <a href="contact.html">Contact</a>
+      <a href="Planning.html" >Planning Analysis</a>
+      <a href="Market Risks.html">Market Risks</a>
+      <a href="Reflection.html">Reflections</a>
+    </nav>
+     <a href="easter-egg.html" class="easter-egg" title="Surprise!">🥚</a>
+    <!-- Header search -->
+    
+  </header>
+
+<main class="egg-wrapper">
+
+  <!-- HERO / INTRO -->
+  <section class="egg-hero">
+    <h1>Easter Egg – Behind the Scenes</h1>
+
+    <p>
+      This hidden page explains the <strong>technical concepts</strong> used while building
+      the Hope Haven website and clearly separates concepts learned from
+      <strong>lectures</strong> versus those learned from
+      <strong>external resources</strong>.
+    </p>
+
+    <div class="progress-wrap">
+      <div class="progress-label">Discovery Progress</div>
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+    </div>
+
+    
+  </section>
+
+  <!-- CONTENT GRID -->
+  <section class="egg-grid">
+
+    <!-- LEFT: FROM LECTURES -->
+    <article class="egg-card">
+      <h2>📘 Technical Concepts Used from Lectures</h2>
+      <ul>
+        <li><strong>HTML5 Semantic Elements</strong> – header, nav, section, article, footer</li>
+        <li><strong>External CSS</strong> using &lt;link&gt; (Lecture 2)</li>
+        <li><strong>CSS Selectors</strong> – class, id, descendant selectors</li>
+        <li><strong>Flexbox & Grid</strong> for responsive layouts (Lectures 6–7)</li>
+        <li><strong>Sticky Positioning</strong> for navigation headers</li>
+        <li><strong>Forms & New HTML Controls</strong> – progress, input types (Lecture 6)</li>
+        <li><strong>Accessibility Principles</strong> (alt text, readable contrast, structure)</li>
+        <li><strong>CSS Transitions & Animations</strong> (Lecture 11)</li>
+        <li><strong>JavaScript Basics</strong> – variables, conditionals, functions (Lecture 10)</li>
+        <li><strong>DOM Manipulation</strong> using getElementById and events</li>
+        <li><strong>SDLC Awareness</strong> – design → build → test → refine (Lecture 12)</li>
+      </ul>
+    </article>
+
+    <!-- RIGHT: BEYOND LECTURES -->
+    <article class="egg-card">
+      <h2>🌐 Concepts Used Beyond Lectures</h2>
+      <ul>
+        <li><strong>LocalStorage</strong> to remember Easter Egg discovery state</li>
+        <li><strong>Modal Design Pattern</strong> for popup content</li>
+        <li><strong>Micro-interactions</strong> for improved user experience</li>
+        <li><strong>UI Polish Techniques</strong> inspired by modern web design practices</li>
+      </ul>
+    </article>
+
+  </section>
+
+</main>
+
+</body>
+</html>
